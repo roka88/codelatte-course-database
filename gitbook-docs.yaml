@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: 코드라떼 데이터베이스
+  structure:
+    - type: space
+      key: space-1
+      title: database
+      path: docs
+      default: true
+      content:
+        directory: ./docs
